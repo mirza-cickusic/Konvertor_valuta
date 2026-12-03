@@ -45,10 +45,9 @@ Ograničenja programa
 Aplikacija je edukativnog karaktera i namijenjena demonstraciji programiranja u Javi i osnovnih principa izrade aplikacija za konverziju valuta.
 
 Tačnost rezultata zavisi od načina na koji su kursevi valuta definisani i ažurirani u aplikaciji. Ukoliko se koriste unaprijed definisani kursevi, rezultati ne moraju odgovarati trenutnim tržišnim vrijednostima.
-Autor
-Mirza Čičkušić
 
-Student računarstva i informatike
+Student: Mirza Čičkušić
+
 IPI Akademija Tuzla
 
 Projekat iz programiranja u Javi – Konvertor valuta.
